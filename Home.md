@@ -1,1 +1,8 @@
-Welcome to the LeBlanc wiki!
+Welcome to the LeBlanc wiki
+
+
+```go
+func main() {
+
+}
+```
